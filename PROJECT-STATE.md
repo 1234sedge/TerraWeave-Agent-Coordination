@@ -1,7 +1,7 @@
 > **V2.1 候选草案（NOT ACTIVE）**：第一阶段，只在隔离文档分支评审。正式 main 与 V1.0 仍生效；禁止依据本草案扩大权限、改主线或发布。
 
 # V2.1 候选阶段状态 · 2027-01-02
-项目负责人于本日要求发起平权升级三阶段。**第一阶段仅候选文档和独立候选分支；V1.0仍正式生效。** 正式协议仓基线 `a6ca9a11bb98ddde0cc73e9e6f818650602a2e95`；开发协调仓默认 main `336bad67f83ff8fb406a614d83cf3ddb65eb1b2f`（只读核验）。两仓当前为公开仓；实际main状态 protected=false、rulesets 列表空，正式可靠保护尚未建立。隔离研究 CI 证据不等于main CI。平权技术权限和实际同文件双端合并演练均UNVERIFIED/NOT RUN。不得据候选记录启动正式协议修改、权限操作、生产并行写入或正式合并。用户批准后按 [验收条件](V2.1-ACCEPTANCE.zh-CN.md)逐项执行。历史状态保留如下，不将其当当前实时进度。
+项目负责人于本日要求发起平权升级三阶段。**第一阶段仅候选文档和独立候选分支；V1.0仍正式生效。** 正式协议仓基线 `a6ca9a11bb98ddde0cc73e9e6f818650602a2e95`；开发协调仓默认 main `336bad67f83ff8fb406a614d83cf3ddb65eb1b2f`（只读核验）。两仓当前为公开仓；实际main状态 protected=false、rulesets 列表空，正式可靠保护尚未建立。隔离研究 CI 证据不等于main CI。初稿手机独审23候选+13原文Blob一致，PASS_STATIC_READBACK_ONLY / REVISE_STAGE2_PLAN / HOLD_ACTIVATION；本修订稿待复核。平权技术权限和实际同文件双端合并演练仍UNVERIFIED/NOT RUN。不得据候选记录启动正式协议修改、权限操作、生产并行写入或正式合并。用户批准后按 [验收条件](V2.1-ACCEPTANCE.zh-CN.md)逐项执行。历史状态保留如下，不将其当当前实时进度。
 
 ---
 

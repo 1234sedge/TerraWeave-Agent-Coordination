@@ -3,8 +3,8 @@
 # V2.1 候选任务队列
 | Task | 阶段 | 状态与门槛 |
 |---|---|---|
-| TW-COORD-V21-01 | 只读核对、候选协议/设计/独立分支、静态一致性验证 | IN REVIEW；手机Dot独立实际核读候选；未获负责人批准不得启02。 |
-| TW-COORD-V21-02 | 双端同文件真实隔离工作区、Git冲突/重复/三方整合/完整回归 | NOT RUN；需负责人批准隔离范围及真实写入权限；不触碰main。 |
+| TW-COORD-V21-01 | 只读核对、候选协议/设计/独立分支、静态一致性验证 | REVISE；初稿手机独审静态通过、阶段2计划须修订；本修订稿待复核。 |
+| TW-COORD-V21-02 | 双端同文件真实隔离工作区、Git冲突/重复/三方整合/完整回归 | NOT RUN；已获负责人条件授权，待修订稿独审通过后仅执行隔离fixture；不触碰main或正式权限。 |
 | TW-COORD-V21-03 | 双方共同验收、实际CI保护的正反例、负责人批准并激活 | NOT RUN；权限及正式协议变更仍需独立批准。 |
 ## 新任务工作流（生效后）
 OPEN → IN_PROGRESS → CANDIDATE → OVERLAP_REVIEW / INTEGRATION → INDEPENDENT_REVIEW → JOINT_ACCEPTANCE → AWAIT_OWNER → ARCHIVED（FAIL/HOLD 与 BLOCKED 可在各阶段出现）。
