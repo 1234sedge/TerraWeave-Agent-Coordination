@@ -1,3 +1,17 @@
+> **V2.1 候选草案（NOT ACTIVE）**：第一阶段，只在隔离文档分支评审。正式 main 与 V1.0 仍生效；禁止依据本草案扩大权限、改主线或发布。
+
+# V2.1 候选任务队列
+| Task | 阶段 | 状态与门槛 |
+|---|---|---|
+| TW-COORD-V21-01 | 只读核对、候选协议/设计/独立分支、静态一致性验证 | IN REVIEW；手机Dot独立实际核读候选；未获负责人批准不得启02。 |
+| TW-COORD-V21-02 | 双端同文件真实隔离工作区、Git冲突/重复/三方整合/完整回归 | NOT RUN；需负责人批准隔离范围及真实写入权限；不触碰main。 |
+| TW-COORD-V21-03 | 双方共同验收、实际CI保护的正反例、负责人批准并激活 | NOT RUN；权限及正式协议变更仍需独立批准。 |
+## 新任务工作流（生效后）
+OPEN → IN_PROGRESS → CANDIDATE → OVERLAP_REVIEW / INTEGRATION → INDEPENDENT_REVIEW → JOINT_ACCEPTANCE → AWAIT_OWNER → ARCHIVED（FAIL/HOLD 与 BLOCKED 可在各阶段出现）。
+task_id / attempt_id / actor / shared_goal_id / base SHA / branch / candidate SHA / 受影响领域 / 输入与输出 / 预算 / 测试 / 依赖 / 失败 / 回滚。两端可独立领取、发出/确认任务并续接，同任务可平行而须记录关联。禁止通过抢占、强推或删除来消灭重叠。未获得owner批准的候选协议不授予实际权限。
+
+---
+## V1.0历史任务快照（原文留存，非新权限）
 # 任务队列
 ## TW-000 · 四方只读接入演练 · 降级验收通过（完整四方尚未验证）
 
